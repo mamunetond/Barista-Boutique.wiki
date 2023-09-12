@@ -10,6 +10,11 @@ Barista Boutique es una plataforma centrada en el mundo del caf√©, nuestro prop√
 
 ![image](https://github.com/mamunetond/Barista-Boutique/assets/47578828/bc1a4f15-2773-4319-a2b8-685bb61fbad4)
 
+# Diagrama de Arquitectura
+
+![image](https://github.com/mamunetond/Barista-Boutique/assets/47578828/fc50307c-11d3-4078-bc1e-bf9a61c88d94)
+
+
 
 
 
