@@ -1,1 +1,1 @@
-# Guía de estilo de estilo de programación para el proyecto en Django - Barista Boutique
+# Guía de estilo de programación para el proyecto en Django - Barista Boutique
