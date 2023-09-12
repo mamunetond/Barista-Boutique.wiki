@@ -8,5 +8,5 @@ Barista Boutique es una plataforma centrada en el mundo del café, nuestro prop�
 
 1. Mario Alejandro Muñetón Durango
 2. Juan José Vélez
-3) Santiago Ospina Idrobo
+3. Santiago Ospina Idrobo
 
