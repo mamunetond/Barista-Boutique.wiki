@@ -1,6 +1,6 @@
 # Reglas de programación
 
-## URLS
+## Urls
 
 1. Solo importar las bibliotecas que se vayan a utilizar en el archivo urls.py
 
