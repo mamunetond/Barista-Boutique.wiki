@@ -8,4 +8,4 @@
 
 # Diagrama de Arquitectura con los requisitos de la entrega 2
 
-![image](https://github.com/mamunetond/Barista-Boutique/assets/47578828/fc50307c-11d3-4078-bc1e-bf9a61c88d94)
+![image](https://github.com/mamunetond/Barista-Boutique/assets/47578828/9dafc6f2-ea87-4086-9b61-fad19fa2f67b)
